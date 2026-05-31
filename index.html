@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E Gowtham - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+<body>
+    <div id="canvas-container"></div>
+    
+    <nav class="navbar">
+        <div class="logo">E Gowtham</div>
+        <div class="mobile-menu-toggle" id="mobile-menu-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="store.html">Store</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1 class="glitch" data-text="Hi, I'm E Gowtham">Hi, I'm E Gowtham</h1>
+                <p>Video Editor • Dancer • PlayStation Gamer</p>
+                <a href="#experience" class="cta-btn">View My Experience</a>
+            </div>
+        </section>
+
+        <section id="about" class="about-section glass-panel">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Hi! My name is E Gowtham. I recently graduated with a Bachelor of Computer Applications (BCA) from Avichi College Of Arts and Science (2021 - 2024). While I have a strong foundation in technology, my true passions lie in creative expression. I am a dedicated Video Editor, an enthusiastic Dancer, and an avid PlayStation Gamer. I love combining my creative vision with my technical background to craft engaging and unique experiences.</p>
+                    <ul class="skills">
+                        <li>Front-End Dev (HTML/CSS/JS)</li>
+                        <li>Game Design & Development</li>
+                        <li>MS Office (Word, Excel, PPT)</li>
+                        <li>Tally ERP (Accounting)</li>
+                        <li>Video Editing</li>
+                        <li>Dancing & Gaming</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="experience-section">
+            <h2>Work Experience</h2>
+            <div class="experience-grid">
+                <div class="experience-card glass-panel">
+                    <h3>Customer Service Manager</h3>
+                    <span style="color: var(--accent-2); font-weight: 600; font-size: 0.95rem; display: block; margin-bottom: 0.8rem;">HealthKart — 2025-2026 (Present)</span>
+                    <p>Directing customer support operations, leading service escalation teams, and optimizing communication strategies to elevate user satisfaction and retention for HealthKart.</p>
+                </div>
+                <div class="experience-card glass-panel">
+                    <h3>Accountant</h3>
+                    <p>Managed financial operations including reporting, payroll, and account reconciliation.</p>
+                </div>
+                <div class="experience-card glass-panel">
+                    <h3>Auditor</h3>
+                    <p>Conducted internal audits to ensure financial accuracy and regulatory compliance.</p>
+                </div>
+                <div class="experience-card glass-panel">
+                    <h3>Visual Management</h3>
+                    <p>Implemented visual merchandising strategies to enhance customer experience and product visibility.</p>
+                </div>
+                <div class="experience-card glass-panel">
+                    <h3>Sales Executive</h3>
+                    <p>Achieved sales targets, built client relationships, and supported revenue growth.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section glass-panel">
+            <h2>Let's Connect</h2>
+            <p>Interested in working together or just want to say hi?</p>
+            
+            <form class="contact-form" style="margin-bottom: 3rem;">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message" rows="5" required></textarea>
+                <button type="submit" class="cta-btn">Send Message</button>
+            </form>
+
+            <div class="contact-info">
+                <div class="contact-item">
+                    <span>📧</span> <a href="mailto:Stunnergowtham137@gmail.com">Stunnergowtham137@gmail.com</a>
+                </div>
+                <div class="contact-item">
+                    <span>💬</span> <a href="https://wa.me/919884575828" target="_blank">Message on WhatsApp</a>
+                </div>
+            </div>
+
+            <div class="social-links" style="margin-bottom: 0;">
+                <a href="#" class="social-icon">LinkedIn</a>
+                <a href="#" class="social-icon">GitHub</a>
+                <a href="https://www.instagram.com/gowtham_stun?igsh=MWU2NXZkYjlzM2d3bA==" target="_blank" class="social-icon">Instagram</a>
+                <a href="#" class="social-icon">YouTube</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Chatbot UI -->
+    <div id="chatbot-container" class="chatbot-hidden glass-panel">
+        <div class="chatbot-header">
+            <h3>Assistant</h3>
+            <button id="chatbot-close">&times;</button>
+        </div>
+        <div class="chatbot-messages" id="chatbot-messages">
+            <div class="message bot-message">Hi there! I'm E Gowtham's virtual assistant. How can I help you today?</div>
+        </div>
+        <div class="chatbot-input">
+            <input type="text" id="chatbot-input-field" placeholder="Type a message...">
+            <button id="chatbot-send">Send</button>
+        </div>
+    </div>
+    
+    <!-- Audio Player -->
+    <audio id="bg-audio" loop>
+        <source src="https://cdn.pixabay.com/audio/2022/05/27/audio_1808fbf07a.mp3" type="audio/mpeg">
+    </audio>
+    <button id="audio-toggle" class="cta-btn" title="Toggle Music">
+        🎵 Play Music
+    </button>
+
+    <button id="chatbot-toggle" class="cta-btn">
+        💬
+    </button>
+
+    <!-- Payment Modal -->
+    <div id="payment-modal" class="modal-overlay hidden">
+        <div class="modal-content glass-panel">
+            <button id="modal-close" class="modal-close">&times;</button>
+            <h3>Complete Your Purchase</h3>
+            <p>Scan the QR code below to make your payment.</p>
+            <div class="qr-container">
+                <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=pay_to_gowtham" alt="Payment QR Code" class="qr-image">
+            </div>
+            <p style="font-size: 0.9rem; color: var(--text-secondary); margin-bottom: 1.5rem;">After payment, please send a screenshot to our WhatsApp to receive your game key!</p>
+            <a href="https://wa.me/919884575828" target="_blank" class="cta-btn whatsapp-btn" style="display: block; text-align: center;">Confirm on WhatsApp</a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

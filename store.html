@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E Gowtham - Game Store</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+<body>
+    <!-- Future Announcements Banner -->
+    <div class="announcement-bar">
+        <span>🚀 Future Announcement: New multiplayer features and exclusive game drops coming soon! Stay tuned!</span>
+    </div>
+
+    <div id="canvas-container"></div>
+    
+    <nav class="navbar">
+        <div class="logo">E Gowtham</div>
+        <div class="mobile-menu-toggle" id="mobile-menu-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="index.html#home">Home</a></li>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html#experience">Experience</a></li>
+            <li><a href="store.html" style="color: var(--text-primary); border-bottom: 2px solid var(--accent-1);">Store</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main style="padding-top: 80px; min-height: 100vh;">
+        <section id="store" class="store-section">
+            <h2 style="margin-top: 5vh;">PlayStation 4 Game Store</h2>
+            <p style="text-align: center; color: var(--text-secondary); margin-bottom: 3rem; font-size: 1.2rem;">Buy & Sell PS4 Game CDs - Contact us on WhatsApp for deals!</p>
+            
+            <div class="store-grid">
+                <!-- PS4 Game 1 -->
+                <div class="game-card glass-panel">
+                    <div class="game-img" style="background-image: url('https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?q=80&w=1400&auto=format&fit=crop'); background-size: cover; background-position: center;"></div>
+                    <div class="game-info">
+                        <h3>God of War</h3>
+                        <p>Epic action-adventure game featuring Kratos and Atreus. Physical PS4 CD in excellent condition.</p>
+                        <div class="game-footer">
+                            <span class="price">₹1,499</span>
+                            <button class="buy-btn">Buy/Sell 🎮</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PS4 Game 2 -->
+                <div class="game-card glass-panel">
+                    <div class="game-img" style="background-image: url('https://images.unsplash.com/photo-1511512578047-dfb367046420?q=80&w=1400&auto=format&fit=crop'); background-size: cover; background-position: center;"></div>
+                    <div class="game-info">
+                        <h3>Spider-Man</h3>
+                        <p>Marvel's Spider-Man - Swing through New York City. Original PS4 game disc available.</p>
+                        <div class="game-footer">
+                            <span class="price">₹1,299</span>
+                            <button class="buy-btn">Buy/Sell 🎮</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PS4 Game 3 -->
+                <div class="game-card glass-panel">
+                    <div class="game-img" style="background-image: url('https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=1400&auto=format&fit=crop'); background-size: cover; background-position: center;"></div>
+                    <div class="game-info">
+                        <h3>The Last of Us Part II</h3>
+                        <p>Intense survival action game. Physical PS4 CD with case in mint condition.</p>
+                        <div class="game-footer">
+                            <span class="price">₹1,799</span>
+                            <button class="buy-btn">Buy/Sell 🎮</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PS4 Game 4 -->
+                <div class="game-card glass-panel">
+                    <div class="game-img" style="background-image: url('https://images.unsplash.com/photo-1552820728-8b83bb6b773f?q=80&w=1400&auto=format&fit=crop'); background-size: cover; background-position: center;"></div>
+                    <div class="game-info">
+                        <h3>Gran Turismo Sport</h3>
+                        <p>Ultimate racing simulator for PS4. Original game disc with all updates available.</p>
+                        <div class="game-footer">
+                            <span class="price">₹999</span>
+                            <button class="buy-btn">Buy/Sell 🎮</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PS4 Game 5 -->
+                <div class="game-card glass-panel">
+                    <div class="game-img" style="background-image: url('https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf?q=80&w=1400&auto=format&fit=crop'); background-size: cover; background-position: center;"></div>
+                    <div class="game-info">
+                        <h3>Uncharted 4</h3>
+                        <p>Nathan Drake's final adventure. PS4 physical disc in perfect working condition.</p>
+                        <div class="game-footer">
+                            <span class="price">₹1,199</span>
+                            <button class="buy-btn">Buy/Sell 🎮</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PS4 Game 6 -->
+                <div class="game-card glass-panel">
+                    <div class="game-img" style="background-image: url('https://images.unsplash.com/photo-1605806616949-1e87b487cb2a?q=80&w=1400&auto=format&fit=crop'); background-size: cover; background-position: center;"></div>
+                    <div class="game-info">
+                        <h3>Horizon Zero Dawn</h3>
+                        <p>Open-world action RPG with stunning graphics. Original PS4 game CD available.</p>
+                        <div class="game-footer">
+                            <span class="price">₹1,399</span>
+                            <button class="buy-btn">Buy/Sell 🎮</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Chatbot UI -->
+    <div id="chatbot-container" class="chatbot-hidden glass-panel">
+        <div class="chatbot-header">
+            <h3>Assistant</h3>
+            <button id="chatbot-close">&times;</button>
+        </div>
+        <div class="chatbot-messages" id="chatbot-messages">
+            <div class="message bot-message">Hi there! I'm Gowtham's virtual assistant. How can I help you today?</div>
+        </div>
+        <div class="chatbot-input">
+            <input type="text" id="chatbot-input-field" placeholder="Type a message...">
+            <button id="chatbot-send">Send</button>
+        </div>
+    </div>
+    
+    <!-- Audio Player -->
+    <audio id="bg-audio" loop>
+        <source src="https://cdn.pixabay.com/audio/2022/05/27/audio_1808fbf07a.mp3" type="audio/mpeg">
+    </audio>
+    <button id="audio-toggle" class="cta-btn" title="Toggle Music">
+        🎵 Play Music
+    </button>
+
+    <button id="chatbot-toggle" class="cta-btn">
+        💬
+    </button>
+
+    <!-- Payment Modal -->
+    <div id="payment-modal" class="modal-overlay hidden">
+        <div class="modal-content glass-panel">
+            <button id="modal-close" class="modal-close">&times;</button>
+            <h3>Buy or Sell PS4 Games</h3>
+            <p>Contact us on WhatsApp to buy or sell PlayStation 4 game CDs!</p>
+            <div class="qr-container">
+                <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://wa.me/919884575828" alt="WhatsApp QR Code" class="qr-image">
+            </div>
+            <p style="font-size: 0.9rem; color: var(--text-secondary); margin-bottom: 1.5rem;">Scan the QR code or click below to chat with us about game deals!</p>
+            <a href="https://wa.me/919884575828?text=Hi!%20I'm%20interested%20in%20PS4%20games" target="_blank" class="cta-btn whatsapp-btn" style="display: block; text-align: center;">Chat on WhatsApp 💬</a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
